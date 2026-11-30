@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 Prodes-Amazônia experiments and pipelines developed using the SITS package
 ================
 <p align="center">
@@ -56,7 +55,3 @@ terms of the Creative Commons license:
 
 For questions, suggestions, or issues, please use the **Issues** section or
 contact the repository maintainers.
-=======
-# prodes-amazonia-nf
-# prodes-amazonia-nf
->>>>>>> 5b293942b3dbe62332f9625fdb25b7d047340915
